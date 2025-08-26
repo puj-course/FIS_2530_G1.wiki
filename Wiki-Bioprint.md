@@ -133,7 +133,7 @@ Los cálculos reflejan los factores de emisión más recientes.
 4. Seguridad
 * Solo los administradores deben tener el permiso para editar factores de cálculo y acceder a la base de datos.
 5. Escalabilidad
-* La aplicación debe soportar al menos a 1000 usuarios simultáneos sin pérdida de rendimiento
+* La aplicación debe soportar al menos a 50 usuarios simultáneos sin pérdida de rendimiento
 6. Mantenibilidad
 * El código debe estar documentado en sus clases y funciones
 * Se deben realizar pruebas unitarias para cada módulo antes de integrarlo
