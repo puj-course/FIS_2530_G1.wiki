@@ -84,8 +84,8 @@ Licencias de software o datos.
 
 ### Caso de Uso General
 ### Actores:
-Usuario: Registra sus actividades y consulta su huella de carbono.
-Administrador: Configura y actualiza los factores de emisión.
+* Usuario: Registra sus actividades y consulta su huella de carbono.
+* Administrador: Configura y actualiza los factores de emisión.
 ### Descripción:
 La plataforma permite a los usuarios registrar actividades diarias (transporte, energía, consumo, etc.) y obtener su huella de carbono. El administrador asegura la precisión de los cálculos actualizando los factores de emisión.
 Precondiciones:
