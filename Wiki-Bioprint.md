@@ -121,7 +121,7 @@ Los cálculos reflejan los factores de emisión más recientes.
 > A3. Si no se guarda un cambio → el sistema alerta sobre cambios no aplicados.
 
 > A4. Si hay falla de conexión → el sistema guarda en caché y sincroniza después.
-### Requisitos no funcionales:
+# Requisitos no funcionales:
 1. Rendimiento
 * El sistema debe calcular la huella de carbono de un usuario en menos de 2 segundos después de ingresar los datos.
 2. Usabilidad
